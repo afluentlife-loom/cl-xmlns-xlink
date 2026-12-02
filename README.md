@@ -43,9 +43,11 @@ Quicklisp dist they are tested at. Developed and tested on SBCL 2.6.9.
 
 ## Contributing
 
-Whether this repository takes issues and pull requests from outside is not
-decided yet; until it is, please do not open pull requests. The same holds
-for cl-xml-vocabularies, whose CONTRIBUTING.md and SECURITY.md say so.
+Issues are welcome: a bug report is most useful with a minimal failing
+case (what you ran, the input, the expected and the actual output, your SBCL
+version and platform). Pull requests are not accepted for now; the reason is
+in cl-xml-vocabularies' CONTRIBUTING.md, as is how security problems are
+reported (its SECURITY.md).
 
 ## License
 
